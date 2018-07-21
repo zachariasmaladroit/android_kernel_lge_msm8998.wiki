@@ -1,0 +1,1 @@
+tags named custom_boot_* are (for now) lineage-15.1 branch based modifications for non-Stock ROMs
